@@ -600,14 +600,17 @@ img {
 .beyond-travel {
 	grid-row: span 2;
 	background-image: linear-gradient(135deg, #66513d, #263d45);
+	background-image: url(https://h89media.blob.core.windows.net/site-images/travel/h89-travelcard.jpg);
 }
 
 .beyond-cycling {
 	background-image: linear-gradient(135deg, #344b36, #17221c);
+	background-image: url(https://h89media.blob.core.windows.net/site-images/fitness/h89-fitnesscard.jpg);
 }
 
 .beyond-music {
 	background-image: linear-gradient(135deg, #623d29, #211a24);
+	background-image: url(https://h89media.blob.core.windows.net/site-images/concerts/h89-concertscard.jpg);
 }
 
 .beyond-card-content {
