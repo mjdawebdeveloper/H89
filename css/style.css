@@ -496,6 +496,31 @@ img {
 	}
 
 /* =========================
+   PORTFOLIO - MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+	.portfolio-grid {
+		grid-template-columns: 1fr;
+		gap: 20px;
+	}
+
+	.project-card {
+		min-height: 280px;
+		padding: 26px;
+	}
+
+	.project-topline {
+		margin-bottom: 30px;
+	}
+
+	.project-card h3 {
+		font-size: 1.45rem;
+	}
+}
+
+/* =========================
    BEYOND THE CODE STATEMENT
 ========================= */
 
@@ -591,7 +616,7 @@ img {
 		inset: 0;
 		z-index: -1;
 		background: linear-gradient( to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.05) );
-	}
+	
 
 	.beyond-card:hover {
 		transform: translateY(-5px);
